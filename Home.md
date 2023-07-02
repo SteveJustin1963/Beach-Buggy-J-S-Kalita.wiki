@@ -55,6 +55,8 @@ Even so, it would still be a very cheap sports car indeed, and marvellous motori
 
   · 
 ## You asked how much is its value ? 
+by Stephen Justin
+
 You asked me about the value of the buggy. Well, in my opinion, it's priceless. When it comes to the cost, there's both an objective and subjective price. The subjective price can vary greatly, but I've seen them sell for anywhere between $8,000 and $25,000 in Australia from 2015 to 2020. Personally, I owned the J&S twice back in the early 80s. I remember paying $3,000 for it initially and then $5,000, but it needed quite a few repairs.
 
 Objectively, the value lies in what the buggy is made of. Let's break it down. When you take the car apart, you'll find an old VW pan with cut and overlap welding. Rust and other issues are common and need to be checked. There's also a reinforced box section chassis steel tube that runs along the perimeter of the pan for added strength. This platform includes the standard and mandatory single roll-over bar, as well as the bolted and welded points for the front bumper and engine bumper or cage (optional). Some people choose to upgrade it further with a three-quarter cage connected to the pan, providing stronger weld and bolted points, and it also runs around the window frame. This offers better protection but adds some weight.
@@ -75,7 +77,7 @@ For those seeking even more customization, removing the reduction gears off the 
 
 On a personal note, I have plans to 3D scan the body and share the scans with others, so future generations can recreate this piece of Australian history and enjoy it. I believe preserving and sharing the design is a way to honor its legacy.
 
-Stephen Justin
+ 
 
 
 ## When 3D scanning a car 
