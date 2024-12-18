@@ -22,6 +22,15 @@ But it is for its beach buggy that J & S is best remembered.
 Beach buggies are open fibreglass bodies sitting on shortened (less 13 inches) VW Beetle chassis, as pioneered by Bruce Meyers in the US with his famous Manx buggy. A number of local companies made copies of the Manx, in varying levels of quality, but not J & S. They designed their own.
 In the late ’60s the firm made its first beach buggy design with a new model dubbed the Fun Buggy. It became one of the most successful cars of its kind in Australia. Owing not a single line of its body to the Meyers Manx model that sparked off the whole buggy rage, the Fun Buggy belonged to the same school with simple, functional and pleasantly attractive lines. It had the usual door-less buggy entry and exit problem of course, especially with a soft-top or hardtop aboard, but it must have had something going for it. Fun Buggy `sales passed the 190 mark` before most States outlawed shortened VW chassis in the early 1970s, effectively killing off the buggy market.
 
+![image](https://github.com/user-attachments/assets/ce74954e-773f-401f-b878-0386e7467cf1)
+
+![image](https://github.com/user-attachments/assets/6299e0b4-50f3-4ad8-9094-0b16a40b619f)
+
+
+https://www.facebook.com/profile.php?id=100062982263301
+
+
+
 ## Trail Buggy
 A few years before the registration restrictions came into force J & S introduced another version which was probably one of the best looking, and certainly one of the best designed buggies ever. Known as the Trail Buggy, the car used the same VW running gear and shortened chassis that had become the standard specification for virtually all street buggies. The Trail Buggy’s body, however, was anything but standard. With swoopy guards, deep windscreen, integral roll-over bar, soft ‘Targa’ top and no doors, the body style was a cross between buggy and sports car.
 
