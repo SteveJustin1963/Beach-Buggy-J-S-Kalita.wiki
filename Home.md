@@ -1,5 +1,6 @@
 Welcome to the Beach-Buggy-J-S-Kalita wiki!
 
+![image](https://github.com/user-attachments/assets/d885cfa9-c52e-4b84-8d50-afe01cffe947)
 
 
 ## The J & S Beach Buggy.
@@ -28,6 +29,12 @@ In the late ’60s the firm made its first beach buggy design with a new model d
 
 
 https://www.facebook.com/profile.php?id=100062982263301
+
+![image](https://github.com/user-attachments/assets/31494ee6-93fb-40f6-afc5-2ebfe2f28b8f)
+
+![image](https://github.com/user-attachments/assets/d40b8984-c46f-4f80-af7b-00bb177b728b)
+
+![image](https://github.com/user-attachments/assets/a0c03852-4614-4d41-bfb2-0f0e24cd1756)
 
 
 
@@ -87,6 +94,7 @@ For those seeking even more customization, removing the reduction gears off the 
 On a personal note, I have plans to 3D scan the body and share the scans with others, so future generations can recreate this piece of Australian history and enjoy it. I believe preserving and sharing the design is a way to honor its legacy.
 
  
+![image](https://github.com/user-attachments/assets/b8c90ded-4f60-4b11-b83a-b3c0343529a6)
 
 
 ## When 3D scanning a car 
